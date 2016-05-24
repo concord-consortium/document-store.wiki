@@ -25,9 +25,9 @@ The CFM allows a user to create a document, share a snapshot of it, continue to 
 
 ## LARA authoring and student running
 
-1. An author can create a shared document in the cloud manager.
-2. ...
-3. A unique runKey is created for a learner(?)
+1. An author can create a shared document in the document store and embeds it in LARA.
+2. The student opens LARA and the document server's Launch page is shown.
+3. A unique runKey is created for a learner by the document store
 4. The user can open the shared document, but not save to it (as they are not the owner)
 5. Using the unique runKey, they can save back to the original document, and the document-store will automatically create a new document for them, and pass back the id of the new document.
 
